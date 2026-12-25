@@ -26,12 +26,12 @@ Ich plane, automatisiere und betreibe robuste hybride IT-Infrastrukturen im Linu
 
 ---
 
-## Ausgewählte Projekte *(In Arbeit / Demnächst)*
+## Ausgewählte Projekte
 
 ### `allprograms` — Plattformübergreifendes Python-Tool für Software-Auditing & Cleanup
 Ein schlankes Python-Tool zur Inventarisierung, Prüfung und Bereinigung installierter Software in heterogenen Umgebungen. Ziel ist volle Transparenz über installierte Pakete und eine saubere, reproduzierbare Systempflege.  
 `Status: In Arbeit` · `Python` · `Cross-Platform`
 
-### `homelab-iac-blueprint` — Bereinigter Proxmox-, Ansible- & Local-AI-Infrastruktur-Blueprint
+### [`homelab-iac-blueprint`](https://github.com/rhopf-it/homelab-iac-blueprint) — Bereinigter Proxmox-, Ansible- & Local-AI-Infrastruktur-Blueprint
 Eine öffentlich bereinigte Infrastructure-as-Code-Referenzarchitektur für automatisiertes Proxmox-VE-Provisioning, gehärtete Debian- und Docker-Workloads, Observability mit Prometheus/Grafana, Caddy als Reverse Proxy sowie einen selbstgehosteten Ollama-Stack – konsequent nach Security-by-Design-Prinzipien aufgebaut.  
-`Status: In Arbeit` · `Proxmox VE` · `Ansible` · `Docker` · `Ollama`
+`Status: Live / Blueprint` · `Proxmox VE` · `Ansible` · `Docker` · `Ollama`
