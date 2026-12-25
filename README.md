@@ -1,37 +1,37 @@
 # Robin Hopf
 
-**IT Systems Integration (FiSi, graduating 2027)**  
-Focused on Windows/Linux hybrid infrastructure, automation, security-by-design, and self-hosted local AI infrastructure.
+**Angehender Fachinformatiker für Systemintegration (FiSi, Abschluss 2027)**  
+Fokus auf Windows/Linux-Hybrid-Infrastruktur, Automatisierung, Security-by-Design und lokale KI-Infrastruktur.
 
 ---
 
-## About Me
+## Über mich
 
-I design, automate, and operate resilient hybrid IT environments spanning Linux and Windows ecosystems. My focus is turning manual system administration into reproducible, well-documented, and secure infrastructure.
+Ich plane, automatisiere und betreibe robuste hybride IT-Infrastrukturen im Linux- und Windows-Umfeld. Mein Anspruch ist es, manuelle Systemadministration in reproduzierbare, sauber dokumentierte und sicher konzipierte Umgebungen zu überführen.
 
-- **Hybrid Infrastructure:** Virtualization, containerization, and administration across Debian Linux and Windows Server environments.
-- **Automation & IaC:** Reproducible provisioning, configuration management, and operational tooling with Ansible, Python, Bash, and PowerShell.
-- **Security-by-Design:** Hardened baselines, least-privilege architecture, network segmentation, and clean reverse-proxy setups.
-- **Local AI Infrastructure:** Deploying and integrating self-hosted inference stacks with Ollama for privacy-first workflows.
+- **Hybride Infrastruktur:** Virtualisierung, Containerisierung und Administration gemischter Umgebungen aus Debian Linux und Windows Server.
+- **Automatisierung & IaC:** Reproduzierbares Provisioning, Konfigurationsmanagement und Administrations-Tooling mit Ansible, Python, Bash und PowerShell.
+- **Security-by-Design:** Gehärtete Baselines, Least-Privilege-Architektur, Netzwerksegmentierung und saubere Reverse-Proxy-Setups.
+- **Lokale KI-Infrastruktur:** Aufbau und Betrieb selbstgehosteter Inferenz-Stacks mit Ollama für datenschutzkonforme Workflows.
 
 ---
 
-## Tech Stack
+## Tech-Stack
 
-| Focus Area | Technologies |
+| Bereich | Technologien |
 | :--- | :--- |
-| **Infrastructure & OS** | ![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-1E293B?style=flat-square) ![Linux (Debian)](https://img.shields.io/badge/Linux_%28Debian%29-1E293B?style=flat-square) ![Windows Server](https://img.shields.io/badge/Windows_Server-1E293B?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square) |
-| **Automation & Tooling** | ![Ansible](https://img.shields.io/badge/Ansible-1E293B?style=flat-square) ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-1E293B?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-1E293B?style=flat-square) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square) |
-| **Monitoring, Edge & Local AI** | ![Prometheus](https://img.shields.io/badge/Prometheus-1E293B?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-1E293B?style=flat-square) ![Caddy](https://img.shields.io/badge/Caddy-1E293B?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1E293B?style=flat-square) |
+| **Infrastruktur & OS** | ![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-1E293B?style=flat-square) ![Linux (Debian)](https://img.shields.io/badge/Linux_%28Debian%29-1E293B?style=flat-square) ![Windows Server](https://img.shields.io/badge/Windows_Server-1E293B?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square) |
+| **Automatisierung & Tooling** | ![Ansible](https://img.shields.io/badge/Ansible-1E293B?style=flat-square) ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-1E293B?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-1E293B?style=flat-square) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square) |
+| **Monitoring, Edge & Lokale KI** | ![Prometheus](https://img.shields.io/badge/Prometheus-1E293B?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-1E293B?style=flat-square) ![Caddy](https://img.shields.io/badge/Caddy-1E293B?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1E293B?style=flat-square) |
 
 ---
 
-## Featured Projects (Coming Soon / In Progress)
+## Ausgewählte Projekte *(In Arbeit / Demnächst)*
 
-### `allprograms` — Cross-Platform Python Software Auditing & Cleanup Utility
-A lightweight Python utility for inventorying, auditing, and cleaning up installed software across heterogeneous environments. Built to provide clear visibility into installed packages and streamline workstation hygiene with safe, repeatable workflows.  
-`Status: In Progress` · `Python` · `Cross-Platform`
+### `allprograms` — Plattformübergreifendes Python-Tool für Software-Auditing & Cleanup
+Ein schlankes Python-Tool zur Inventarisierung, Prüfung und Bereinigung installierter Software in heterogenen Umgebungen. Ziel ist volle Transparenz über installierte Pakete und eine saubere, reproduzierbare Systempflege.  
+`Status: In Arbeit` · `Python` · `Cross-Platform`
 
-### `homelab-iac-blueprint` — Sanitized Proxmox, Ansible & Local AI Infrastructure Blueprint
-A public, sanitized Infrastructure-as-Code reference architecture showcasing automated Proxmox VE provisioning, hardened Debian and Docker workloads, Prometheus/Grafana observability, Caddy reverse proxying, and a self-hosted Ollama inference stack—built with security-by-design principles.  
-`Status: In Progress` · `Proxmox VE` · `Ansible` · `Docker` · `Ollama`
+### `homelab-iac-blueprint` — Bereinigter Proxmox-, Ansible- & Local-AI-Infrastruktur-Blueprint
+Eine öffentlich bereinigte Infrastructure-as-Code-Referenzarchitektur für automatisiertes Proxmox-VE-Provisioning, gehärtete Debian- und Docker-Workloads, Observability mit Prometheus/Grafana, Caddy als Reverse Proxy sowie einen selbstgehosteten Ollama-Stack – konsequent nach Security-by-Design-Prinzipien aufgebaut.  
+`Status: In Arbeit` · `Proxmox VE` · `Ansible` · `Docker` · `Ollama`
